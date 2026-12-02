@@ -30,7 +30,7 @@ jobs:
         run: npm test
 
       - name: Copy the web app into www/
-        run: cp index.html logo.png icon-192.png www/
+        run: cp index.html logo.png icon-192.png splash-logo.png www/
 
       - name: Create the Android project
         run: npx cap add android
