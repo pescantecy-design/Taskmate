@@ -1,0 +1,8 @@
+{
+  "appId": "com.taskmate.app",
+  "appName": "Taskmate",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

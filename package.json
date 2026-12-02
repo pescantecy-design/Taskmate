@@ -1,0 +1,18 @@
+{
+  "name": "taskmate-apk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Taskmate Android app: a Capacitor wrapper around the Taskmate web app",
+  "scripts": {
+    "test": "node --test tests/money.test.js",
+    "sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/core": "^6.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.0"
+  }
+}
